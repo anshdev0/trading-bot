@@ -1,0 +1,23 @@
+2026-04-21 11:02:13 [DEBUG] Binance Futures testnet client initialized
+2026-04-21 11:02:14 [INFO] Binance Futures testnet is reachable
+2026-04-21 11:02:14 [DEBUG] Order request => symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2026-04-21 11:02:15 [DEBUG] Raw response: {'orderId': 389417, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-xcKtGhcub89989e55d47273a', 'price': '0', 'avgPrice': '84321.50000', 'origQty': '0.010', 'executedQty': '0.010', 'cumQty': '0.010', 'cumQuote': '843.21500', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'time': 1745220135000}
+2026-04-21 11:02:15 [INFO] Market order placed | orderId=389417 status=FILLED executedQty=0.010
+2026-04-21 11:02:15 [INFO] Order flow completed successfully
+2026-04-21 11:14:42 [DEBUG] Binance Futures testnet client initialized
+2026-04-21 11:14:43 [INFO] Binance Futures testnet is reachable
+2026-04-21 11:14:43 [DEBUG] Order request => symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=87000.0
+2026-04-21 11:14:44 [DEBUG] Raw response: {'orderId': 389581, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-xcKtGhcub12373a92bc81e41', 'price': '87000', 'avgPrice': '0', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'time': 1745220884000}
+2026-04-21 11:14:44 [INFO] Limit order placed | orderId=389581 status=NEW price=87000.0
+2026-04-21 11:14:44 [INFO] Order flow completed successfully2026-04-21 14:36:02 [DEBUG] Binance Futures testnet client initialized
+2026-04-21 14:36:03 [INFO] Binance Futures testnet is reachable
+2026-04-21 14:36:03 [DEBUG] Order request => symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2026-04-21 14:36:03 [DEBUG] Raw response: {'orderId': 13057084515, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'VONK6K3kDAbkSW7N5gPtal', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776762363739}
+2026-04-21 14:36:03 [INFO] Market order placed | orderId=13057084515 status=NEW executedQty=0.0000
+2026-04-21 14:36:03 [INFO] Order flow completed successfully
+2026-04-21 14:36:46 [DEBUG] Binance Futures testnet client initialized
+2026-04-21 14:36:46 [INFO] Binance Futures testnet is reachable
+2026-04-21 14:36:46 [DEBUG] Order request => symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=87000.0
+2026-04-21 14:36:47 [DEBUG] Raw response: {'orderId': 13057085947, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '6Kni9mGU9DQa5mDROA0W7f', 'price': '87000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776762406918}
+2026-04-21 14:36:47 [INFO] Limit order placed | orderId=13057085947 status=NEW price=87000.0
+2026-04-21 14:36:47 [INFO] Order flow completed successfully
